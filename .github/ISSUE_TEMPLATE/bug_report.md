@@ -1,38 +1,76 @@
 ---
 name: Bug report
-about: Create a report to help us improve
-title: ''
-labels: ''
+about: Report broken or unexpected behaviour with an Anode product or service
+title: '[Component] Short description of the issue'
+labels: 'bug'
 assignees: ''
+---
+
+## What is affected?
+
+**Product** (if applicable):
+- [ ] Hub
+- [ ] Meter
+- [ ] Batri
+- [ ] Not product-specific
+
+**Component where the bug occurs:**
+- [ ] Hardware / physical device behaviour
+- [ ] Firmware (on-device software)
+- [ ] Mobile app (iOS / Android)
+- [ ] Website
 
 ---
 
-**Describe the bug**
-A clear and concise description of what the bug is.
+## Version information
 
-**To Reproduce**
-Steps to reproduce the behavior:
-1. Go to '...'
-2. Click on '....'
-3. Scroll down to '....'
-4. See error
+Fill in what's relevant to the component above.
 
-**Expected behavior**
-A clear and concise description of what you expected to happen.
+| | Version |
+|---|---|
+| Firmware | *(found in app: Settings → Device → About)* |
+| Mobile app | *(iOS/Android — found in app footer or App Store)* |
+| Phone OS | *(e.g. iOS 18.3, Android 15)* |
+| Browser | *(e.g. Chrome 124, Safari 18 — for website issues)* |
 
-**Screenshots**
-If applicable, add screenshots to help explain your problem.
+---
 
-**Desktop (please complete the following information):**
- - OS: [e.g. iOS]
- - Browser [e.g. chrome, safari]
- - Version [e.g. 22]
+## What happened
 
-**Smartphone (please complete the following information):**
- - Device: [e.g. iPhone6]
- - OS: [e.g. iOS8.1]
- - Browser [e.g. stock browser, safari]
- - Version [e.g. 22]
+A clear description of the bug. What did you see or experience?
 
-**Additional context**
-Add any other context about the problem here.
+---
+
+## What you expected to happen
+
+What should have happened instead?
+
+---
+
+## Steps to reproduce
+
+Help us reproduce the issue reliably:
+
+1. 
+2. 
+3. 
+
+**How often does it happen?** (e.g. every time, occasionally, once)
+
+---
+
+## Error messages or codes
+
+Paste any error messages shown in the app, website, or on the device. For hardware issues, include LED states if relevant (e.g. "solid red light on Hub").
+
+---
+
+## When did it start?
+
+Did this stop working after a specific firmware, app, or website update? Approximately when did you first notice it?
+
+---
+
+## Additional context
+
+Anything else that might be relevant — screenshots, screen recordings, or logs. Avoid including personal information such as your full serial number, email, or account details in public issues.
