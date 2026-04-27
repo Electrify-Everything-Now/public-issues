@@ -36,3 +36,5 @@ This is not a support channel. If you need help with your Anode setup, account, 
 **[Open an issue →](https://github.com/Electrify-Everything-Now/public-issues/issues/new/choose)**
 
 The template will guide you through the information we need to investigate and reproduce the problem.
+
+Issue forms use Markdown for formatting — see this [Markdown cheat sheet](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) if you're not familiar with it.
