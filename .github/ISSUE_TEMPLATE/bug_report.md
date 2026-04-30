@@ -1,7 +1,7 @@
 ---
 name: Bug report
 about: Report broken or unexpected behaviour with an Anode product or service
-title: '[Component] Short description of the issue'
+title: '[Bug] [Component] Short description of the issue'
 labels: 'bug'
 assignees: ''
 ---

@@ -1,7 +1,7 @@
 ---
 name: Feature request
 about: Suggest an improvement or new capability for an Anode product
-title: '[Product] Short description of the feature'
+title: '[Feature] [Product] Short description of the feature'
 labels: 'enhancement'
 assignees: ''
 ---
